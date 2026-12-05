@@ -1,0 +1,9 @@
+JOGO PATO QUACK - ARQUIVOS SEPARADOS
+
+Estrutura:
+- index.html: estrutura da página
+- css/style.css: estilos visuais
+- js/script.js: lógica e funcionamento do jogo
+
+Para jogar, mantenha as pastas css e js junto do index.html e abra o index.html em um navegador.
+Não mova os arquivos para fora dessas pastas sem atualizar os caminhos no HTML.
