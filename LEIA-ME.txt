@@ -1,0 +1,32 @@
+JOGO PATO QUACK - ARQUIVOS SEPARADOS
+
+Estrutura:
+- index.html: estrutura e alternância entre Clicker e RPG
+- css/style.css: estilos visuais
+- js/script.js: lógica e funcionamento dos dois modos
+
+Para jogar, mantenha as pastas css e js junto do index.html e abra o index.html em um navegador.
+Não mova os arquivos para fora dessas pastas sem atualizar os caminhos no HTML.
+
+MODOS DE JOGO
+- O Clicker e o RPG têm telas separadas, com botões para alternar entre eles.
+- O RPG é desbloqueado após 5 renascimentos (rebirths).
+- Quacks pertencem somente ao Clicker.
+- Moedas do RPG são independentes e só podem ser obtidas dentro do RPG, principalmente derrotando inimigos e concluindo missões/contratos.
+- O Capitão Ganso oferece contratos de caça repetíveis. Aceite um, derrote os inimigos da região indicada e volte para resgatar moedas e XP.
+
+ECONOMIA DO RPG
+- O RPG usa moedas próprias. Quacks, Quackeries e Quackzikill do Clicker não podem ser usados nas lojas do RPG.
+- Inimigos derrotados entregam moedas; chefes dão recompensas maiores, com pagamento reduzido nas revanche.
+- Missões da campanha e secundárias também dão moedas e XP.
+- Contratos de caça do Capitão Ganso podem ser repetidos: aceite um contrato, vença os inimigos daquela região e volte para resgatar a recompensa.
+- Em saves antigos, o progresso do personagem e os itens são mantidos. Como antes não existia saldo separado do RPG, as moedas começam em 0 para evitar converter automaticamente a fortuna do Clicker.
+
+QUEST SECRETA: ENMA — LÂMINA DO JURAMENTO
+- A quest só aparece no Pato Ferreiro depois de concluir todas as missões dele: Conchas para a forja e A bigorna afundada.
+- Ouça a lenda e procure as Ruínas do Primeiro Quack. A partir da terceira expedição, procure cinco veios de Minério Celeste. Cada veio é protegido por dois Sentinelas fortalecidos.
+- Entregue os cinco minérios ao ferreiro. Explore as Ruínas até pelo menos a sexta expedição e enfrente um Eco da Lâmina por runa para recuperar as três Runas do Juramento.
+- Entregue as três runas ao ferreiro. A partir da oitava expedição, enfrente um Espectro da Bainha por fragmento e recupere os três Fragmentos da Bainha.
+- Volte ao ferreiro para concluir a relíquia. Para revelar o Santuário do Corte Imóvel, também será necessário derrotar o Eco Vazio, conquistar a Lâmina do Primeiro Quack no altar das Ruínas (missão As três páginas) e completar doze expedições às Ruínas.
+- Enfrente o Ronin do Primeiro Quack, agora com 2.800 HP e duas fases de combate. Ele é um chefe de fim de jogo: exige bons equipamentos, magias e uso estratégico da defesa, mas foi ajustado para ser vencível sem depender de sorte absurda.
+- A Enma não foi enfraquecida: continua sendo uma arma Mítica com 82 de ataque e 16% de crítico. Cada ataque consome 4 MP para causar 25% mais dano; sem MP suficiente, o ataque funciona normalmente. A Lâmina do Primeiro Quack (65 ATQ e 8% de crítico) é o melhor comparativo antes dela, então a Enma continua sendo uma recompensa claramente superior.
