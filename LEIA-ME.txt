@@ -1,0 +1,267 @@
+PATOQUACK — GUIA COMPLETO DA CAMPANHA, ARMAS, FORJA E DLC
+========================================================
+
+Este arquivo reúne os sistemas principais do RPG, a ordem de progressão, a aquisição de todas as espadas especiais, as missões secretas, os materiais de forja e o conteúdo da expansão.
+
+1. COMO ABRIR E JOGAR
+---------------------
+- index.html: página principal e alternância entre Clicker e RPG.
+- css/style.css: aparência e layout.
+- js/script.js: lógica do jogo, combates, missões, equipamentos e salvamento.
+- Mantenha index.html junto das pastas css e js. Abra o arquivo em um navegador moderno.
+- O RPG é desbloqueado após 5 Rebirths no modo Clicker.
+- As moedas, itens, níveis e equipamentos do RPG são independentes dos recursos do Clicker. Quacks, Quackeries e Quackzikill não compram itens nem melhorias do RPG.
+- O progresso do RPG é salvo pelo próprio jogo no navegador. Antes de substituir arquivos ou limpar os dados do navegador, faça uma cópia/backup do save quando possível.
+
+2. PRIMEIROS PASSOS E PROGRESSÃO DA CAMPANHA
+--------------------------------------------
+- Comece na Vila Bico Dourado e converse com os NPCs: Pato Mercador, Pato Ferreiro, Dona Marreca, Capitão Ganso, Pato Cartógrafo e Coruja Bibliotecária.
+- Aceite com o Capitão Ganso a missão “Reconstruir o painel da cidade”. Reúna 3 pranchas nas margens da Lagoa e 4 pregos derrotando inimigos da Lagoa. Entregue a missão para liberar o Bosque.
+- Faça missões secundárias e contratos do Capitão Ganso. Eles fornecem moedas exclusivas do RPG, XP e recompensas úteis.
+- A progressão principal segue os guardiões e regiões na ordem abaixo. Algumas rotas também pedem mapas, fragmentos do Sino ou missões secundárias.
+
+ORDEM DAS REGIÕES DA CAMPANHA PRINCIPAL
+1. Vila Bico Dourado — área segura, NPCs, compras, missões e preparação.
+2. Lagoa do Começo — Barão Bagre.
+3. Bosque das Migalhas — Rainha Raposa.
+4. Pântano das Garças — Feiticeira Garça.
+5. Penhascos do Ninho — Águia Tirana.
+6. Porto Afundado — Almirante Polvo; obtenha o mapa para avançar.
+7. Ruínas do Primeiro Quack — O Eco Vazio; reúna os cinco fragmentos do Sino.
+8. Mina de Sal Negro — Colosso da Mina.
+9. Biblioteca Afogada — Bibliotecária Afogada.
+10. Deserto das Ossadas — Rei das Ossadas.
+11. Forja Celeste — Mestre da Forja Oca.
+12. Torre do Sino Partido — Cavaleiro do Eclipse.
+13. Abismo do Primeiro Som — Leviatã do Primeiro Silêncio.
+14. Depois dos requisitos de campanha, aceite “O último juramento” com o Capitão Ganso e enfrente O Primeiro Silêncio.
+
+DICAS DE PROGRESSÃO
+- Explore cada região várias vezes. Os pontos de exploração revelam inimigos especiais, tesouros, expedições, chefes e objetivos de missões.
+- O mapa pode exigir derrotar o chefe anterior. Porto e Ruínas possuem requisitos adicionais de mapa/fragmentos.
+- Descansar na Vila custa moedas do RPG. Subir de nível recupera apenas parte do HP e MP; não conte com cura total automática.
+- Leve até 5 magias preparadas por batalha. Observe o custo de MP: algumas magias são fortes, mas podem deixar você sem recursos para curar ou se defender.
+- Chefes podem ter várias fases, ataques carregados e reforços. Observe a mensagem de preparação e use itens/defesas antes dos golpes mais fortes.
+
+3. TODAS AS ESPADAS E COMO CONSEGUI-LAS
+---------------------------------------
+As espadas abaixo são equipamentos individuais, exceto a Santoryu, que representa três lâminas usadas juntas em um único espaço de arma.
+
+ESPADAS INICIAIS E DE PROGRESSÃO
+- Bico de Madeira — equipamento inicial, recebido ao começar o RPG.
+- Lança de Junco — comprada com o Pato Mercador.
+- Espada de Concha — recompensa da missão “Conchas para a forja”, do Pato Ferreiro. Reúna 3 conchas na Lagoa e entregue a missão.
+- Bico de Bronze — comprado com o Mercador após avançar até o Bosque.
+- Tridente do Lago — comprado com o Mercador após avançar pelo Pântano.
+- Espada das Penas — comprada com o Mercador após avançar pelos Penhascos.
+- Martelo do Milho — recompensa da missão “A bigorna afundada”, do Pato Ferreiro. A missão depende do avanço até o Porto; recupere a bigorna no Porto e entregue-a.
+
+VALORES-BASE DE ATQ DE TODAS AS ARMAS (após o reforço de +55%)
+A legenda da Mochila, as comparações do Mercador e a Forja usam os mesmos valores-base atualizados; materiais e custos também são calculados a partir deles. Quando uma arma está aprimorada, a Mochila mostra o ATQ atual e o valor-base entre parênteses.
+Os valores já são os valores reais usados no combate, sem multiplicador separado. Todos terminam em 0 ou 5.
+- Bico de Madeira: 15 ATQ.
+- Lança de Junco: 25 ATQ.
+- Espada de Concha: 40 ATQ.
+- Bico de Bronze: 55 ATQ.
+- Tridente do Lago: 70 ATQ.
+- Espada das Penas: 85 ATQ.
+- Martelo do Milho: 110 ATQ.
+- Lâmina do Primeiro Quack: 155 ATQ.
+- Enma: 235 ATQ.
+- Wado Ichimonji: 120 ATQ.
+- Sandai Kitetsu: 140 ATQ.
+- Shusui: 165 ATQ.
+- Sabre de Shanks: 175 ATQ.
+- Yoru: 190 ATQ.
+- Santoryu: 310 ATQ.
+
+ESPADAS RARAS, LENDÁRIAS E MÍTICAS
+- Lâmina do Primeiro Quack (155 ATQ, 8% crítico) — escondida no Altar sem Nome, nas Ruínas do Primeiro Quack. Primeiro conclua a missão “As três páginas”, da Dona Marreca, encontrando as páginas perdidas no Pântano, nos Penhascos e no Porto. Depois explore as Ruínas pelo menos 3 vezes e interaja com o Altar sem Nome para receber a lâmina. Ela também é um requisito da etapa final da busca pela Enma.
+- Wado Ichimonji (120 ATQ, 8% crítico) — recompensa do Colosso da Mina, chefe da Mina de Sal Negro. Derrote o chefe da região.
+- Sandai Kitetsu (140 ATQ, 12% crítico) — recompensa do Rei das Ossadas, chefe do Deserto das Ossadas.
+- Shusui (165 ATQ, 10% crítico) — recompensa do Cavaleiro do Eclipse, chefe da Torre do Sino Partido.
+- Sabre de Shanks (175 ATQ, 14% crítico) — recompensa da missão “A noite que não termina”, oferecida pela Coruja Bibliotecária. A missão exige derrotar o Rei das Ossadas e o Mestre da Forja Oca; fale com a Coruja e conclua a missão para receber a espada.
+- Yoru — Lâmina da Noite (190 ATQ, 12% crítico) — recompensa do Leviatã do Primeiro Silêncio, chefe do Abismo do Primeiro Som.
+- Enma — Lâmina do Juramento (235 ATQ, 18% crítico) — recompensa da missão secreta tardia do Pato Ferreiro. Veja a seção 4.
+- Santoryu — Wado, Sandai e Enma (310 ATQ, 24% crítico) — recompensa da missão suprema do Pato Ferreiro no Abismo. Veja a seção 5.
+
+Observação: Shusui é uma espada individual e não faz parte do trio usado para formar a Santoryu nesta versão. O trio correto é Wado Ichimonji + Sandai Kitetsu + Enma.
+
+4. MISSÃO SECRETA DA ENMA — PASSO A PASSO
+----------------------------------------
+A Enma não aparece como recompensa comum nem pode ser comprada. Para revelar sua missão:
+1. Conclua as duas missões do Pato Ferreiro: “Conchas para a forja” e “A bigorna afundada”.
+2. Derrote o Cavaleiro do Eclipse na Torre do Sino Partido.
+3. Volte ao Pato Ferreiro e ouça “A lenda da lâmina”.
+4. Nas Ruínas do Primeiro Quack, explore pelo menos 3 vezes e enfrente os veios guardados por dois Sentinelas até reunir 5 Minérios Celestes.
+5. Entregue os minérios ao Ferreiro. Explore as Ruínas pelo menos 6 vezes e derrote 3 Ecos da Lâmina para obter 3 Runas do Juramento.
+6. Entregue as runas. Explore as Ruínas pelo menos 8 vezes e derrote 3 Espectros da Bainha para obter 3 Fragmentos da Bainha.
+7. Entregue os fragmentos. Na Forja Celeste, complete 12 expedições e derrote o Guardião da Tempera, com 6.800 HP.
+8. Para abrir o Santuário do Corte Imóvel, derrote o Eco Vazio, conquiste a Lâmina do Primeiro Quack e complete: 24 expedições nas Ruínas, 12 na Forja Celeste, 10 na Torre do Sino e 8 no Deserto das Ossadas.
+9. Enfrente e derrote o Ronin do Primeiro Quack, com 7.600 HP. A vitória concede a Enma.
+
+Efeito da Enma: cada ataque consome 4 MP para causar 25% mais dano. Se não houver MP suficiente, o ataque ainda funciona normalmente.
+A Enma pode ser conquistada antes dos chefes finais da campanha e é um dos três componentes necessários para obter a Santoryu.
+
+5. MISSÃO SUPREMA DA SANTORYU — PASSO A PASSO
+--------------------------------------------
+1. Primeiro conquiste a Enma e tenha na mochila as três armas: Wado Ichimonji, Sandai Kitetsu e Enma.
+2. Depois de obter a Enma, fale com o Pato Ferreiro e aceite “O juramento das três lâminas”.
+3. Vá ao Abismo do Primeiro Som e complete 10 expedições. Enfrente o Espadachim do Fio Cego na Prova do Corte.
+4. Complete 12 expedições no Abismo e enfrente o Guardião das Bainhas na Prova da Guarda. Ele luta acompanhado por um sentinela.
+5. Complete 14 expedições no Abismo e derrote a Sombra das Três Bainhas na Prova do Fôlego.
+6. Complete 16 expedições no Abismo e enfrente o Mestre do Santoryu, com 10.200 HP, 215 ATQ, 145 DEF e três fases. Ele também conta com um sentinela de apoio.
+7. Volte ao Pato Ferreiro e conclua a missão para receber a Santoryu.
+
+A Santoryu reúne Wado, Sandai e Enma simultaneamente em um único espaço de arma. Possui 310 ATQ e 24% de crítico, exatamente 75 ATQ a mais que a Enma, e preserva o efeito especial da Enma: +25% de dano por ataque ao consumir 4 MP.
+
+IMPORTANTE: a Santoryu é opcional para a campanha principal. O Primeiro Silêncio pode ser enfrentado com qualquer arma. A Santoryu pode ser obtida antes dele, mas não é uma exigência para iniciar ou vencer o combate.
+
+6. FORJA E SISTEMA DE MELHORIAS
+-------------------------------
+- Fale com o Pato Ferreiro e escolha o equipamento que deseja aprimorar.
+- Cada nível de melhoria aumenta em 15% o atributo principal da arma ou armadura. O ATQ-base das armas já recebeu um reforço permanente de 55%, arredondado para cima ao próximo múltiplo de 5; nos upgrades de ATQ, cada etapa também avança pelo menos 5 pontos para manter a progressão visível.
+- Os dois primeiros níveis (+1 e +2) continuam custando somente moedas do RPG.
+- A partir do terceiro nível (+3), armas e armaduras exigem moedas e materiais específicos. Acessórios não entram no sistema de melhoria.
+- As armas agora podem chegar progressivamente até +10. O limite é liberado conforme os chefes da história são derrotados; armaduras mantêm o limite anterior de +3.
+- O Ferreiro mostra o custo em moedas, o material exigido, a quantidade que você possui e qual chefe libera o próximo nível. O Diário registra os materiais coletados.
+- O valor mostrado na Mochila acompanha o nível da melhoria: ATQ/DEF exibidos já incluem os +15% por nível. Exemplo: Enma tem 235 ATQ base após o reforço permanente e chega a 345 ATQ no +3. Todo ATQ de arma é arredondado para cima para terminar em 0 ou 5. O Ferreiro mostra o valor atual e o valor previsto para o próximo nível.
+
+PROGRESSÃO DOS UPGRADES DE ARMAS
+- +1 e +2: disponíveis desde o começo, somente moedas.
+- +3: disponível desde o começo; exige moedas e o material definido pela força-base da arma.
+- +4: liberado após derrotar o Colosso da Mina. Exige Ferro Negro. Este nível pode ser comprado antes de entrar na Biblioteca Afogada, usando o minério obtido na Mina de Sal Negro.
+- +5: liberado após derrotar a Bibliotecária Afogada. Exige Prata de Memória.
+- +6: liberado após derrotar o Rei das Ossadas. Exige Ouro Fóssil.
+- +7: liberado após derrotar o Mestre da Forja Oca. Exige Aço Celeste.
+- +8: liberado após derrotar o Leviatã do Primeiro Silêncio, no Abismo. Exige Liga Abissal.
+- +9: liberado após derrotar o Astrônomo do Fim, no Observatório Partido da DLC. Exige Poeira Estelar.
+- +10: liberado após derrotar a Soberana do Trono de Sal. Exige Essência Nula.
+- Nas armas comuns, a quantidade de material cresce gradualmente conforme o nível. A exigência do +3 continua sendo a regra anterior; do +4 ao +10, os custos aumentam de forma moderada.
+- A Santoryu mantém sua sequência exclusiva de minérios raros da DLC do +3 ao +10. Sua composição e seu efeito especial não são removidos pela melhoria.
+
+MATERIAIS DA CAMPANHA PRINCIPAL
+- Lagoa do Começo: Concha Bruta.
+- Bosque das Migalhas: Fibra Resistente.
+- Pântano das Garças: Cobre Bruto.
+- Penhascos do Ninho: Ferro de Ninho.
+- Porto Afundado: Prata Salina.
+- Ruínas do Primeiro Quack: Cristal Antigo.
+- Mina de Sal Negro: Ferro Negro.
+- Biblioteca Afogada: Prata de Memória.
+- Deserto das Ossadas: Ouro Fóssil.
+- Forja Celeste: Aço Celeste.
+- Torre do Sino Partido: Obsidiana do Sino.
+- Abismo do Primeiro Som: Liga Abissal.
+
+MATERIAIS DA DLC
+- Jardim das Cinzas: Cinza Eterna.
+- Pântano de Vidro: Vidro Lunar.
+- Cidadela Ferrugem: Aço Abissal.
+- Mar de Cinzas: Pérola de Cinzas.
+- Cripta dos Reis: Sal Primordial.
+- Floresta Invertida: Seiva Viva.
+- Observatório Partido: Poeira Estelar.
+- Fenda Rubra: Sangue Cristalizado.
+- Trono de Sal: Sal do Monarca.
+- Núcleo do Nada: Essência Nula.
+
+COMO OBTER MATERIAIS
+- Cada vitória em combate tem 38% de chance de conceder 1 Fragmento de Metal, um recurso extra.
+- Contra inimigos comuns, o material característico da região tem 52% de chance de cair, normalmente 1 unidade.
+- Ao vencer um chefe pela primeira vez, o material característico da região é garantido em quantidade maior: 2 unidades.
+- Na DLC, inimigos comuns têm 48% de chance de conceder o minério regional; chefes garantem 2 unidades.
+- Missões especiais da DLC também concedem lotes de minérios raros. Elas são uma forma importante de garantir os recursos necessários para a Santoryu.
+
+MATERIAL EXIGIDO POR EQUIPAMENTO
+- A exigência das armas e armaduras comuns é determinada pelo maior valor-base de ATQ ou DEF do equipamento:
+  * Até 20: Concha Bruta.
+  * 21 a 35: Cobre Bruto.
+  * 36 a 55: Ferro de Ninho.
+  * 56 a 80: Prata Salina.
+  * 81 a 105: Cristal Antigo.
+  * 106 a 125: Ouro Fóssil.
+  * 126 a 160: Aço Celeste.
+  * Acima de 160: Liga Abissal.
+- A tabela por força-base acima vale para o upgrade +3 das armas comuns e para as melhorias já existentes das armaduras. Do +4 ao +10, as armas comuns passam a usar os minérios definidos pela progressão da história na seção 6.
+- Quantidade para armas comuns: +3 exige 2 unidades; +4 exige 2; +5 exige 2; +6 exige 3; +7 exige 3; +8 exige 4; +9 exige 4; +10 exige 5. Além dos materiais, cada nível também exige moedas.
+- Santoryu usa uma sequência exclusiva de minérios raros. Para avançar de +2 para +3, exige Cinza Eterna; +3 para +4, Vidro Lunar; +4 para +5, Aço Abissal; +5 para +6, Pérola de Cinzas; +6 para +7, Sal Primordial; +7 para +8, Seiva Viva; +8 para +9, Poeira Estelar; +9 para +10, Essência Nula. Além do minério, cada nível exige moedas e quantidade crescente do material.
+- A Santoryu não perde sua composição nem seu efeito especial ao ser aprimorada.
+
+7. DLC — ALÉM DO PRIMEIRO SILÊNCIO
+----------------------------------
+DESBLOQUEIO E VISIBILIDADE
+- A expansão só é liberada depois de derrotar O Primeiro Silêncio, chefe final da campanha principal.
+- Antes dessa vitória, as dez áreas da DLC ficam completamente ocultas no mapa: não aparecem como locais bloqueados nem como “???”.
+- Depois de vencer O Primeiro Silêncio, as regiões da expansão aparecem e podem ser exploradas em sequência. Cada chefe libera a rota para a região seguinte.
+
+AS DEZ ÁREAS, INIMIGOS E CHEFES
+1. Jardim das Cinzas — Mariposa de Brasa, Cervo Carbonizado e Flor Cadavérica. Chefe: Dríade da Última Brasa (18.000 HP).
+   Missão: “A flor que não queima”. Explore a região pelo menos 2 vezes e recolha 3 Cinzas Eternas.
+2. Pântano de Vidro — Sanguessuga Vítrea, Garça de Cristal e Lodo Espelhado. Chefe: Oráculo do Espelho Partido (20.500 HP).
+   Missão: “O lago dos reflexos”. Explore pelo menos 3 vezes e vença o Reflexo do Pato para obter Vidro Lunar.
+3. Cidadela Ferrugem — Autômato de Sucata, Cão de Engrenagens e Artilheiro Ferrugem. Chefe: Rei das Engrenagens (23.500 HP).
+   Missão: “Oficina sem mestre”. Explore pelo menos 3 vezes e reative a prensa para obter Aço Abissal.
+4. Mar de Cinzas — Náufrago de Fuligem, Baleia de Cinzas e Medusa Carbonária. Chefe: Leviatã das Cinzas (26.500 HP).
+   Missão: “O sino naufragado”. Explore pelo menos 3 vezes e recupere a Pérola de Cinzas.
+5. Cripta dos Reis — Coveiro Real, Sentinela Mumificado e Coruja Funerária. Chefe: Imperador dos Sete Túmulos (30.000 HP).
+   Missão: “Tributo aos reis”. Explore pelo menos 3 vezes e resolva o enigma do túmulo. A resposta correta é “O sal da memória”; recompensa: Sal Primordial.
+6. Floresta Invertida — Aranha de Raiz, Macaco do Avesso e Ent de Cabeça Baixa. Chefe: Árvore ao Contrário (33.500 HP).
+   Missão: “Coração das raízes”. Explore pelo menos 4 vezes e vença o guardião para obter Seiva Viva.
+7. Observatório Partido — Astrônomo Cego, Cometa Faminto e Corvo Estelar. Chefe: Astrônomo do Fim (37.000 HP).
+   Missão: “Chuva de estrelas”. Explore pelo menos 4 vezes para recolher Poeira Estelar.
+8. Fenda Rubra — Parasita Rubro, Cavaleiro Rasgado e Olho da Fenda. Chefe: Ferida que Caminha (41.000 HP).
+   Missão: “O coração da ferida”. Explore pelo menos 4 vezes e extraia Sangue Cristalizado.
+9. Trono de Sal — Arauto Salino, Leão de Sal e Dama do Trono. Chefe: Soberana do Trono de Sal (45.500 HP).
+   Missão: “A coroa partida”. Explore pelo menos 4 vezes para obter Sal do Monarca.
+10. Núcleo do Nada — Fragmento do Nada, Quack Perdido e Devorador de Mundos. Chefe: QUACK ZERO — O Devorador do Primeiro Quack (42.000 HP, três fases).
+    Missão: “A última essência”. Explore pelo menos 4 vezes e derrote o Guardião da Essência para obter Essência Nula. O chefe final da DLC é QUACK ZERO.
+
+OBSERVAÇÕES DA EXPANSÃO
+- A DLC possui missões de exploração e objetivos próprios em cada região, além de contratos e combates comuns.
+- O chefe de uma região é necessário para abrir a seguinte. Prepare-se para uma escalada grande de HP, ATQ e DEF.
+- QUACK ZERO possui três fases, ataques de grande dano, drenagem e recuperação. Guarde recursos para o combate prolongado.
+- A aba Cheats/Experimentos só é liberada depois de derrotar QUACK ZERO, não apenas depois do chefe final da campanha principal.
+- Todas as armas podem chegar progressivamente ao +10; a Santoryu mantém sua rota especial de minérios raros do +3 ao +10. Os minérios raros das dez áreas também alimentam a melhoria das outras armas nos níveis finais.
+
+8. MAGIAS, ITENS E RECURSOS
+---------------------------
+- Dona Marreca ensina magias. Algumas são gratuitas, outras custam moedas, e outras são liberadas ao vencer chefes ou encontrar relíquias.
+- A Dona Marreca também possui o Santuário de Aprimoramento Arcano. Cada magia aprendida pode ser melhorada individualmente, com moedas e um material regional.
+- Cada nível arcano aumenta em 10% a potência do dano mágico, da cura ou da recuperação de MP. Magias defensivas recebem +1 turno de duração a cada três níveis. O custo de MP original de cada magia não muda.
+- Os níveis arcanos são liberados gradualmente: +1 após o Barão Bagre; +2 após a Águia Tirana; +3 após o Colosso da Mina; +4 após a Bibliotecária Afogada; +5 após o Leviatã do Primeiro Silêncio; +6 após a Dríade da Última Brasa; +7 após o Imperador dos Sete Túmulos; +8 após a Árvore ao Contrário; +9 após o Astrônomo do Fim; e +10 após a Soberana do Trono de Sal.
+- Custos em moedas por nível arcano: +1 55; +2 110; +3 190; +4 300; +5 470; +6 700; +7 1.000; +8 1.400; +9 1.900; +10 2.500. Cada aprimoramento também exige o minério indicado abaixo.
+- Materiais dos aprimoramentos arcanos: +1 Concha Bruta; +2 Cobre Bruto; +3 Ferro Negro; +4 Prata de Memória; +5 Liga Abissal; +6 Cinza Eterna; +7 Sal Primordial; +8 Seiva Viva; +9 Poeira Estelar; +10 Essência Nula. Os dois últimos níveis exigem 2 unidades do minério por magia.
+- Rajada de Penas é ensinada gratuitamente. Cura da Lagoa, Bolha Protetora, Quack Trovoada, Redemoinho, Sopro Congelante, Escudo Dourado, Canto da Maré, Chuva de Milho e Quack Supremo são obtidos por compra, chefes, tesouros ou missões específicas.
+- Itens consumíveis são úteis para recuperar HP/MP, remover efeitos negativos e fugir de combates comuns. Fuga não funciona contra chefes.
+- Moedas de batalha, XP, materiais e equipamentos pertencem ao RPG. O modo Clicker tem economia separada.
+
+9. DIFICULDADE E BALANCEAMENTO
+------------------------------
+- Inimigos comuns têm mais vida, ataque e defesa que as versões iniciais do projeto; o dano recebido foi ajustado para reduzir picos excessivos de punição.
+- Chefes podem possuir múltiplas fases, ataques carregados, cura, defesa reforçada e inimigos de apoio.
+- Vida: base de 60 HP, com progressão de 16 por nível.
+- MP: base de 40, com progressão aproximada de 4,6 por nível, além de bônus de equipamentos.
+- Cada nível recupera apenas 25% do HP e do MP.
+- Até 5 magias podem ser preparadas por batalha. Cura da Lagoa recupera 22% do HP, custa 22 MP e só pode ser usada uma vez por batalha.
+- Magias defensivas e de recuperação têm duração/custos limitados. Planeje o MP e use itens quando necessário.
+
+10. SALVAMENTO, COMPATIBILIDADE E TESTES
+----------------------------------------
+- O jogo possui migrações para preservar a maior parte dos saves antigos e adaptar progressos anteriores às missões novas.
+- Uma migração da Santoryu antiga pode remover a versão anterior do conjunto e pedir que o jogador refaça a missão para conquistar a composição correta: Wado + Sandai + Enma. Isso evita manter uma Santoryu obtida por requisitos antigos.
+- Se estiver atualizando uma versão anterior, mantenha uma cópia do ZIP antigo e do save antes de substituir arquivos.
+- A sintaxe do JavaScript e a integridade do arquivo ZIP podem ser verificadas tecnicamente, mas isso não substitui uma partida completa de teste no navegador.
+
+FIM DO GUIA — BOA JORNADA, E QUE O QUACK ESTEJA COM VOCÊ!
+
+AJUSTES DE COMBATE — ATUALIZAÇÃO
+- Itens consumíveis usados durante uma batalha não consomem o turno do jogador. É possível usar um ou mais itens da mochila e, em seguida, atacar ou lançar uma magia antes da resposta dos inimigos. Cada uso ainda consome a unidade correspondente do inventário.
+- Os ataques dos inimigos comuns causam 15% mais dano do que na versão anterior. Ainda assim, permanecem abaixo do dano original do jogo. O dano dos chefes não foi alterado.
+- O ATQ-base de todas as armas foi aumentado em 55% e arredondado para cima ao próximo valor terminado em 0 ou 5. Exemplo: Enma passou de 150 para 235 ATQ; Santoryu passou de 200 para 310 ATQ. Esse aumento já está incorporado no atributo da arma e não existe multiplicador geral adicional durante o combate. Os upgrades continuam aumentando o ATQ em 15% por nível; o resultado é arredondado para cima ao próximo 0 ou 5, garantindo ao menos +5 ATQ por etapa. O efeito especial da Enma/Santoryu (+25% por 4 MP) continua sendo aplicado separadamente.
+- O efeito especial de Enma e Santoryu permanece: quando há pelo menos 4 MP, o golpe consome 4 MP e recebe mais 25% de dano.
+
+APRIMORAMENTOS ADICIONAIS DE ARMAS E MAGIAS
+- Os upgrades de armas e magias são bônus de progressão aplicados sobre os valores atuais. O ATQ-base das armas foi reforçado em 55%, conforme descrito acima; os valores-base das magias não foram alterados.
+- A vida dos chefes, seus atributos, suas fases e seus padrões de ataque também permanecem iguais.
+- Para melhorar uma arma, fale com o Pato Ferreiro. Para melhorar magias aprendidas, fale com Dona Marreca. A progressão é salva junto com o restante do RPG.
